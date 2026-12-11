@@ -2030,6 +2030,7 @@ with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva i
   shortcode `[sssihms_staff_registration]` (no test flag: real OTP SMS, responses not marked TEST). Not in any menu;
   the link is sent to staff by HR.
 - OTP text changed to the generic `Sairam, your SSSIHMS-WFD verification OTP is {#var#}. - SSSIHMS-WFD`, submitted on
-  DLT as template "Verification-OTP". Still no SMS until its template ID is entered under Anniversary 2027 → Settings.
+  DLT as template "Verification-OTP" (ID 1077379680035339992), approved the same day and entered under Anniversary
+  2027 → Settings, so the public page now sends real OTP SMS. The test page still shows the code on screen.
 - HR IDs now match without leading zeros after the letters (WFD033 = WFD33), because HR stores WFD33.
 - Caches purged (whitefield directories only). To undo the page: delete page 57122.
