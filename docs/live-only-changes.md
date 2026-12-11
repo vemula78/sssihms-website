@@ -2008,3 +2008,18 @@ replaced with Praveen's text (daily dietitian rounds, coordination with the Medi
 Kitchen to Ward" → "From Diet Planning to Meal Delivery"; card "Prepared in Our Kitchen" → "Prepared with Care, Served
 with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva in the Kitchen" kept). Backups in
 `~/brochure-backups-20261021/dietary-edits-20261024/`.
+
+## 2026-12-11 — Anniversary 2027 staff registration: plugin deployed, private test page
+
+- **New mu-plugin** `sssihms-wfd-staff-registration.php` with `sssihms-wfd-assets/staff-registration.js` (code in the
+  private server repo, which documents it). On first load it created `sai_4_sssihms_sr_staff`, `_resp` and `_otp`,
+  the role "Anniversary registration (HR)" and the capability `sssihms_sr_manage` (also given to administrators).
+  wp-admin gains an **Anniversary 2027** menu.
+- **New private page 57121** "Anniversary Registration (test)" (`/anniversary-registration-test/`), Divi layout copied
+  from the feedback portal's test page 56664 (banner code module + form code module), shortcode
+  `[sssihms_staff_registration test="1"]`. Visitors get 404. Not in any menu. Responses from it are marked TEST.
+- **No SMS goes out yet.** The OTP text is not registered on DLT; until its template ID is entered under Anniversary
+  2027 → Settings, no OTP SMS is sent, and on the test page HR users always see the code on screen instead.
+- The staff list is empty, so nobody can register until HR uploads it.
+- Caches purged (whitefield directories only). To undo: delete page 57121, remove the two files, drop the three tables
+  and the options `sssihms_sr_db`, `sssihms_sr_settings`, `sssihms_sr_last_upload`.
