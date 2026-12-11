@@ -2034,3 +2034,7 @@ with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva i
   2027 → Settings, so the public page now sends real OTP SMS. The test page still shows the code on screen.
 - HR IDs now match without leading zeros after the letters (WFD033 = WFD33), because HR stores WFD33.
 - Caches purged (whitefield directories only). To undo the page: delete page 57122.
+- HR's jobs login (an Editor account) was given the extra role "Anniversary registration (HR)", so it sees
+  wp-admin → Anniversary 2027 (responses, staff list, settings, export). Given to that one user only, not to the
+  Editor role, because the other editors must not see staff names and mobiles. To undo:
+  `wp user remove-role <id> sssihms_sr_hr`.
