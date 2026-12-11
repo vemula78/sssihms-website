@@ -2023,3 +2023,13 @@ with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva i
 - The staff list is empty, so nobody can register until HR uploads it.
 - Caches purged (whitefield directories only). To undo: delete page 57121, remove the two files, drop the three tables
   and the options `sssihms_sr_db`, `sssihms_sr_settings`, `sssihms_sr_last_upload`.
+
+## 2026-12-11 — Anniversary 2027 staff registration: public page
+
+- **New public page 57122** "Anniversary Registration" (`/anniversary-registration/`), same layout as test page 57121,
+  shortcode `[sssihms_staff_registration]` (no test flag: real OTP SMS, responses not marked TEST). Not in any menu;
+  the link is sent to staff by HR.
+- OTP text changed to the generic `Sairam, your SSSIHMS-WFD verification OTP is {#var#}. - SSSIHMS-WFD`, submitted on
+  DLT as template "Verification-OTP". Still no SMS until its template ID is entered under Anniversary 2027 → Settings.
+- HR IDs now match without leading zeros after the letters (WFD033 = WFD33), because HR stores WFD33.
+- Caches purged (whitefield directories only). To undo the page: delete page 57122.
