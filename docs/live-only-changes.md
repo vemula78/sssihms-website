@@ -2038,3 +2038,13 @@ with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva i
   wp-admin → Anniversary 2027 (responses, staff list, settings, export). Given to that one user only, not to the
   Editor role, because the other editors must not see staff names and mobiles. To undo:
   `wp user remove-role <id> sssihms_sr_hr`.
+
+## 2026-12-13 — Anniversary 2027: staff list loaded, upload reads the "Staff" sheet
+
+- The plugin's upload read the first worksheet, but the template sent to HR has "Instructions" first and the list on
+  "Staff", so HR's file was rejected for a missing header. The reader now takes the sheet named "Staff", else the
+  first one. Deployed.
+- HR's list (from the email thread, 12-Dec) loaded through the plugin's own checks: 725 rows read, 722 stored,
+  3 rejected for a missing or invalid mobile (HR asked to correct them), 74 without a date of joining (the form asks
+  them). The copy on the server was deleted after loading; the list is not in any repository.
+- Real OTP SMS confirmed end to end on the public page with a staff ID.
