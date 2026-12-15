@@ -2048,3 +2048,14 @@ with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva i
   3 rejected for a missing or invalid mobile (HR asked to correct them), 74 without a date of joining (the form asks
   them). The copy on the server was deleted after loading; the list is not in any repository.
 - Real OTP SMS confirmed end to end on the public page with a staff ID.
+
+## 2026-12-15 — Anniversary 2027: changes agreed by DV and HR
+
+- Third answer "No, but my family will attend" (same questions as Yes; the count then excludes the staff member).
+  Totals count those family members; the responses page shows them in their own column.
+- Staff with no date of joining now count as non-2026 joinees (17-Jan only); the "Did you join in 2026?" question
+  is gone. None of the 2 responses so far had used it.
+- Confirmation SMS after each submission, sent only once its DLT template ID is entered in Settings. Template
+  "Registration-Confirmation" submitted on Airtel DLT the same day, pending with the registrar (Service Implicit, Health, two alphanumeric
+  variables); no confirmation SMS goes out until it is approved and its ID entered.
+- Registration closes 31-Dec-2026 11:59 pm (Settings), and the form now says so. Caches purged (whitefield only).
