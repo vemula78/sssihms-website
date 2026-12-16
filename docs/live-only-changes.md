@@ -2071,7 +2071,8 @@ Requested by the Neurosciences manager by email on 14-Dec (names first, qualific
   "Six-year Direct DrNB programme in Neurosurgery" (the email's wording). The overview's cards show designation only,
   so 87 was not changed. Written with `$wpdb->update`, gated on the backup's sha256. Backup:
   `~/nesu-faculty-126.bak-20261216`. Caches purged (whitefield directories only).
-- The page intro still says all the consultants hold the MCh, which does not fit the two DrNB entries; left for the
-  owner to decide.
+- **Intro (126), same day, at Praveen's request:** "all holding the MCh in Neurosurgery" → "holding the MCh or trained
+  through the Direct DrNB programme in Neurosurgery", to fit the two DrNB entries. Backup:
+  `~/nesu-faculty-126.bak-20261216b`. Caches purged again.
 - The prototype (`src/`) does not have these three and still lists Dr. Sauradeep Sarkar, whose cards were removed from
   126 and 87 on 10-Dec. Do not re-import either page from it.
