@@ -2059,3 +2059,19 @@ with Devotion"; eyebrow "Selfless Service" → "Seva in Action" (heading "Seva i
   "Registration-Confirmation" submitted on Airtel DLT the same day, pending with the registrar (Service Implicit, Health, two alphanumeric
   variables); no confirmation SMS goes out until it is approved and its ID entered.
 - Registration closes 31-Dec-2026 11:59 pm (Settings), and the form now says so. Caches purged (whitefield only).
+
+## 2026-12-16 — Neurosurgery Faculty: three junior consultants
+
+Requested by the Neurosciences manager by email on 14-Dec (names first, qualifications in a second email that day).
+
+- **14-Dec (logged late):** Dr. Pooja Choudhary, Dr. V. Parvathi and Dr. Muhammed Khizar Mohiuddin, each "Jr. Consultant",
+  added after Dr. Sanjay H.M on **Faculty (126)** and the **Neurosurgery overview (87)**, as initials cards (no photos
+  yet). Backups on the VM: `~/nesu-faculty-126.bak-20261214`, `~/neurosurgery-87.bak-20261214`.
+- **16-Dec, Faculty (126) only:** Dr. Choudhary's role is now "MCh, Jr. Consultant"; the other two get a detail line
+  "Six-year Direct DrNB programme in Neurosurgery" (the email's wording). The overview's cards show designation only,
+  so 87 was not changed. Written with `$wpdb->update`, gated on the backup's sha256. Backup:
+  `~/nesu-faculty-126.bak-20261216`. Caches purged (whitefield directories only).
+- The page intro still says all the consultants hold the MCh, which does not fit the two DrNB entries; left for the
+  owner to decide.
+- The prototype (`src/`) does not have these three and still lists Dr. Sauradeep Sarkar, whose cards were removed from
+  126 and 87 on 10-Dec. Do not re-import either page from it.
