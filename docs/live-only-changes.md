@@ -2076,3 +2076,15 @@ Requested by the Neurosciences manager by email on 14-Dec (names first, qualific
   `~/nesu-faculty-126.bak-20261216b`. Caches purged again.
 - The prototype (`src/`) does not have these three and still lists Dr. Sauradeep Sarkar, whose cards were removed from
   126 and 87 on 10-Dec. Do not re-import either page from it.
+
+## 2026-12-19 — Anniversary 2027: editable departure and return dates
+
+- DV asked on 15-Dec for the dates to be filled in by default and open to change; this had been missed when
+  Guna's earlier "travel dates" point was dropped. The form now has Departure and Return drop-downs (Fri 15-Jan
+  to Mon 18-Jan 2027), pre-filled with the group's plan (2026 joinees 16 → 17 Jan, everyone else 17 → 17 Jan),
+  for "Yes" and "No, but my family will attend", by bus or self. Return cannot be before departure.
+- Stored in two new columns of the responses table (plugin DB version 2; upgraded on first load). The 2 responses
+  saved before this have no dates: HR's new "People by travel dates" table and the export (new columns Departure,
+  Return, Dates) assume the group's dates for them and label them so. The confirmation SMS text is unchanged.
+- Tested on the local copy (12 server checks, both groups in the browser), then deployed; backup of the previous
+  files on the VM in `~/sr-bak-20261219/`. Caches purged (whitefield directories only).
