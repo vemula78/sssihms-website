@@ -2088,3 +2088,27 @@ Requested by the Neurosciences manager by email on 14-Dec (names first, qualific
   Return, Dates) assume the group's dates for them and label them so. The confirmation SMS text is unchanged.
 - Tested on the local copy (12 server checks, both groups in the browser), then deployed; backup of the previous
   files on the VM in `~/sr-bak-20261219/`. Caches purged (whitefield directories only).
+
+## 2026-12-20 — Padya Sudha page replaced (751 entries, 12 scripts, 12 translations)
+
+- `/static/poetry-pages/padya-sudha.html` is now built from the Swami Poems data package by
+  `scripts/build-padya-sudha.mjs` (template `scripts/padya-sudha.template.html`, page script
+  `scripts/padya-sudha.page.js`). 750 poems plus the closing end matter (key `717b`, shown as a summary);
+  64 old units that held several verses are split (`3a`, `3b`, ...). Old `#dp-p-N` links are redirected to
+  `N`a by the page script. Japanese is not on the site.
+- Script (12) and translation (12) files load on demand from `padya-sudha-data/` (same origin, `?v=20261220`).
+  The Telugu verses are copied verbatim; English meanings and all translations are machine-generated and
+  unreviewed by native readers or a Telugu scholar, and the page says so in a banner, by the translation
+  selector, in each translation block and at the foot of the page. Do not remove that wording until review
+  has actually happened.
+- The old lazy files `padya-sudha.scripts.{kannada,tamil,malayalam}.json` are gone from the server (404);
+  the new page does not use them. The Tamil transliteration is the new style (no superscript digits).
+- **Repo had drifted from live, and was synced before deploying.** The live `divine-poetry.html`,
+  `sai-compositions.html`, their `*.scripts.*.json` files and `toc-nav.js` were newer than `src/poetry-pages/`
+  (lazy script files, the mobile contents toggle, stacked sticky bars). `deploy-static.sh` replaces the whole
+  tree, so those live files were copied into `src/` first; the deploy then left them byte-identical.
+  (The `src/` copy of the old `padya-sudha.html` was a 6.9 MB eager-loading version, not what was live.)
+- Backup of the entire live `static/` tree taken before the deploy, kept on the Mac outside the repo in
+  `~/Documents/SSSIHMS-Backups/static-2026-12-20/` (`static-live-before.tgz`, extracted copy, `ROLLBACK.sh`).
+  Rollback: run `~/Documents/SSSIHMS-Backups/static-2026-12-20/ROLLBACK.sh`, then purge both caches.
+- Caches purged (Divi `et-cache/1/4` and the whitefield WP Super Cache directories only).
